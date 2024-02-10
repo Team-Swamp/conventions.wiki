@@ -1,1 +1,0 @@
-How we going to write any kind of loop, for loop & while loop.
